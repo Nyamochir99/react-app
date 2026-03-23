@@ -16,10 +16,24 @@ const Home = () => {
         header2={"Hello, Apple Intelligence."}
         but1={"Learn more"}
         but2={"Buy"}
-        bgImage={"images/16pro.jpg"}
+        bgImage={"/images/16pro.jpg"}
+        isBlue={true}
       />
-      <BigContent />
-      <BigContent />
+      <BigContent
+        header1={"iPhone 16"}
+        header2={"Hello, Apple Intelligence."}
+        but1={"Learn more"}
+        but2={"Buy"}
+        bgImage={"/images/16.jpg"}
+        isBlue={false}
+      />
+      <BigContent
+        header1={"Gift magic."}
+        header2={"Make their holiday whish come true."}
+        but1={"Shop gifts"}
+        bgImage={"/images/gift.jpg"}
+        isBottom={true}
+      />
     </div>
   );
 };
